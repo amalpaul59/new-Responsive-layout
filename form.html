@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+    <style>
+        nav{
+            display: flex;
+            justify-content: space-between;    
+        }
+        nav .container {
+               text-align: center;
+        }
+         nav a{
+            text-decoration: none;
+            color: black;
+            font-size: 30px;        
+         }
+         .login-form{
+            display: flex;
+            flex-direction: column;
+         }
+          .login-form input{
+              margin-top: 10px;
+              width: 30%;
+          }
+          .side{
+            width: 10%;
+          }
+    </style>
+</head>
+<body>
+      <nav>
+           <div class="container">
+            <a href="">Home</a>
+           <a href="">about</a>
+           </div>
+           <a href="">login</a>
+      </nav>
+      <form class="login-form">
+             <h3>Please Submit this form</h3>
+             <label>Email:</label>
+             <input type="email" name="Email" id=" " placeholder="your email">
+             <br>
+              <label>Name:</label>
+             <input type="password" name="" id="your password" placeholder="your password">
+             <div class="side">
+                <input type="submit" value="submit">
+             <input type="reset" value="clear">
+
+             </div>
+      </form>
+</body>
+</html>
